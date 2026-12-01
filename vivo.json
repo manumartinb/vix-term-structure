@@ -1,15 +1,15 @@
 {
  "base": {
   "spot": 19.34,
-  "spot_edad_min": 15.2,
+  "spot_edad_min": 15.1,
   "spot_vivo": true,
   "valor": 0.032649,
   "pct": 67.5,
   "obs": 897,
   "fiable": true
  },
- "momento": "2026-12-01 21:00:08",
- "ventana_s": 5.48,
+ "momento": "2026-12-01 21:15:05",
+ "ventana_s": 4.95,
  "todas_a_la_vez": true,
  "patas_en_vivo": 8,
  "patas_total": 8,
@@ -23,8 +23,8 @@
    "vencimiento": "2026-12-16",
    "precio": 19.65,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-01 20:40"
+   "edad_min": 15.1,
+   "vela": "2026-12-01 21:00"
   },
   {
    "hueco": "M2",
@@ -32,26 +32,26 @@
    "vencimiento": "2027-01-20",
    "precio": 20.4,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-01 20:40"
+   "edad_min": 15.1,
+   "vela": "2026-12-01 21:00"
   },
   {
    "hueco": "M3",
    "contrato": "VXG2027",
    "vencimiento": "2027-02-17",
-   "precio": 20.93,
+   "precio": 20.89,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-01 20:40"
+   "edad_min": 15.1,
+   "vela": "2026-12-01 21:00"
   },
   {
    "hueco": "M4",
    "contrato": "VXH2027",
    "vencimiento": "2027-03-17",
-   "precio": 21.2,
+   "precio": 21.15,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-01 20:40"
+   "edad_min": 20.1,
+   "vela": "2026-12-01 20:55"
   },
   {
    "hueco": "M5",
@@ -59,8 +59,8 @@
    "vencimiento": "2027-04-21",
    "precio": 21.6,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-01 20:40"
+   "edad_min": 20.1,
+   "vela": "2026-12-01 20:55"
   },
   {
    "hueco": "M6",
@@ -68,8 +68,8 @@
    "vencimiento": "2027-05-18",
    "precio": 21.65,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-01 20:40"
+   "edad_min": 20.1,
+   "vela": "2026-12-01 20:55"
   },
   {
    "hueco": "M7",
@@ -77,8 +77,8 @@
    "vencimiento": "2027-06-16",
    "precio": 21.7,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-01 20:40"
+   "edad_min": 20.1,
+   "vela": "2026-12-01 20:55"
   },
   {
    "hueco": "M8",
@@ -86,7 +86,7 @@
    "vencimiento": "2027-07-21",
    "precio": 21.9,
    "origen": "vivo",
-   "edad_min": 20.2,
+   "edad_min": 35.1,
    "vela": "2026-12-01 20:40"
   }
  ],
@@ -98,14 +98,14 @@
    "fiable": true
   },
   "M3/M1": {
-   "pct": 62.3,
-   "ratio": 0.06514,
+   "pct": 63.2,
+   "ratio": 0.063104,
    "obs": 898,
    "fiable": true
   },
   "M4/M1": {
-   "pct": 63.5,
-   "ratio": 0.07888,
+   "pct": 63.9,
+   "ratio": 0.076336,
    "obs": 898,
    "fiable": true
   },
@@ -134,14 +134,14 @@
    "fiable": true
   },
   "M3/M2": {
-   "pct": 57.9,
-   "ratio": 0.02598,
+   "pct": 60.0,
+   "ratio": 0.02402,
    "obs": 898,
    "fiable": true
   },
   "M4/M2": {
-   "pct": 59.9,
-   "ratio": 0.039216,
+   "pct": 61.9,
+   "ratio": 0.036765,
    "obs": 898,
    "fiable": true
   },
@@ -170,56 +170,56 @@
    "fiable": true
   },
   "M4/M3": {
-   "pct": 61.3,
-   "ratio": 0.0129,
+   "pct": 61.8,
+   "ratio": 0.012446,
    "obs": 898,
    "fiable": true
   },
   "M5/M3": {
-   "pct": 53.2,
-   "ratio": 0.032011,
+   "pct": 51.1,
+   "ratio": 0.033988,
    "obs": 898,
    "fiable": true
   },
   "M6/M3": {
-   "pct": 59.4,
-   "ratio": 0.0344,
+   "pct": 58.5,
+   "ratio": 0.036381,
    "obs": 898,
    "fiable": true
   },
   "M7/M3": {
-   "pct": 64.1,
-   "ratio": 0.036789,
+   "pct": 63.0,
+   "ratio": 0.038775,
    "obs": 876,
    "fiable": true
   },
   "M8/M3": {
-   "pct": 62.5,
-   "ratio": 0.046345,
+   "pct": 61.5,
+   "ratio": 0.048348,
    "obs": 852,
    "fiable": true
   },
   "M5/M4": {
-   "pct": 43.7,
-   "ratio": 0.018868,
+   "pct": 39.7,
+   "ratio": 0.021277,
    "obs": 898,
    "fiable": true
   },
   "M6/M4": {
-   "pct": 58.3,
-   "ratio": 0.021226,
+   "pct": 56.2,
+   "ratio": 0.023641,
    "obs": 898,
    "fiable": true
   },
   "M7/M4": {
-   "pct": 63.8,
-   "ratio": 0.023585,
+   "pct": 62.4,
+   "ratio": 0.026005,
    "obs": 876,
    "fiable": true
   },
   "M8/M4": {
-   "pct": 61.7,
-   "ratio": 0.033019,
+   "pct": 60.5,
+   "ratio": 0.035461,
    "obs": 852,
    "fiable": true
   },
