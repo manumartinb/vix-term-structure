@@ -1,15 +1,15 @@
 {
  "base": {
-  "spot": 20.42,
-  "spot_edad_min": 20.2,
+  "spot": 20.47,
+  "spot_edad_min": 15.2,
   "spot_vivo": true,
-  "valor": 0.035749,
-  "pct": 69.6,
+  "valor": 0.033219,
+  "pct": 70.7,
   "obs": 630,
   "fiable": true
  },
- "momento": "2026-12-17 20:15:08",
- "ventana_s": 2.67,
+ "momento": "2026-12-17 20:30:09",
+ "ventana_s": 3.97,
  "todas_a_la_vez": true,
  "patas_en_vivo": 8,
  "patas_total": 8,
@@ -24,7 +24,7 @@
    "precio": 21.15,
    "origen": "vivo",
    "edad_min": 20.2,
-   "vela": "2026-12-17 19:55"
+   "vela": "2026-12-17 20:10"
   },
   {
    "hueco": "M2",
@@ -33,16 +33,16 @@
    "precio": 21.7,
    "origen": "vivo",
    "edad_min": 20.2,
-   "vela": "2026-12-17 19:55"
+   "vela": "2026-12-17 20:10"
   },
   {
    "hueco": "M3",
    "contrato": "VXH2027",
    "vencimiento": "2027-03-17",
-   "precio": 22.05,
+   "precio": 22.06,
    "origen": "vivo",
-   "edad_min": 15.2,
-   "vela": "2026-12-17 20:00"
+   "edad_min": 20.2,
+   "vela": "2026-12-17 20:10"
   },
   {
    "hueco": "M4",
@@ -50,17 +50,17 @@
    "vencimiento": "2027-04-21",
    "precio": 22.48,
    "origen": "vivo",
-   "edad_min": 15.2,
-   "vela": "2026-12-17 20:00"
+   "edad_min": 20.2,
+   "vela": "2026-12-17 20:10"
   },
   {
    "hueco": "M5",
    "contrato": "VXK2027",
    "vencimiento": "2027-05-18",
-   "precio": 22.51,
+   "precio": 22.55,
    "origen": "vivo",
-   "edad_min": 15.2,
-   "vela": "2026-12-17 20:00"
+   "edad_min": 20.2,
+   "vela": "2026-12-17 20:10"
   },
   {
    "hueco": "M6",
@@ -69,7 +69,7 @@
    "precio": 22.6,
    "origen": "vivo",
    "edad_min": 20.2,
-   "vela": "2026-12-17 19:55"
+   "vela": "2026-12-17 20:10"
   },
   {
    "hueco": "M7",
@@ -77,7 +77,7 @@
    "vencimiento": "2027-07-21",
    "precio": 22.8,
    "origen": "vivo",
-   "edad_min": 40.2,
+   "edad_min": 55.2,
    "vela": "2026-12-17 19:35"
   },
   {
@@ -86,7 +86,7 @@
    "vencimiento": "2027-08-18",
    "precio": 22.87,
    "origen": "vivo",
-   "edad_min": 90.2,
+   "edad_min": 105.2,
    "vela": "2026-12-17 18:45"
   }
  ],
@@ -98,8 +98,8 @@
    "fiable": true
   },
   "M3/M1": {
-   "pct": 68.8,
-   "ratio": 0.042553,
+   "pct": 68.4,
+   "ratio": 0.043026,
    "obs": 630,
    "fiable": true
   },
@@ -110,8 +110,8 @@
    "fiable": true
   },
   "M5/M1": {
-   "pct": 69.3,
-   "ratio": 0.064303,
+   "pct": 69.0,
+   "ratio": 0.066194,
    "obs": 630,
    "fiable": true
   },
@@ -134,8 +134,8 @@
    "fiable": true
   },
   "M3/M2": {
-   "pct": 66.8,
-   "ratio": 0.016129,
+   "pct": 66.1,
+   "ratio": 0.01659,
    "obs": 630,
    "fiable": true
   },
@@ -146,8 +146,8 @@
    "fiable": true
   },
   "M5/M2": {
-   "pct": 65.7,
-   "ratio": 0.037327,
+   "pct": 64.5,
+   "ratio": 0.039171,
    "obs": 630,
    "fiable": true
   },
@@ -170,38 +170,38 @@
    "fiable": true
   },
   "M4/M3": {
-   "pct": 49.3,
-   "ratio": 0.019501,
+   "pct": 50.4,
+   "ratio": 0.019039,
    "obs": 630,
    "fiable": true
   },
   "M5/M3": {
-   "pct": 62.5,
-   "ratio": 0.020862,
+   "pct": 60.7,
+   "ratio": 0.022212,
    "obs": 630,
    "fiable": true
   },
   "M6/M3": {
-   "pct": 66.5,
-   "ratio": 0.024943,
+   "pct": 66.9,
+   "ratio": 0.024479,
    "obs": 618,
    "fiable": true
   },
   "M7/M3": {
-   "pct": 65.6,
-   "ratio": 0.034014,
+   "pct": 65.8,
+   "ratio": 0.033545,
    "obs": 620,
    "fiable": true
   },
   "M8/M3": {
-   "pct": 69.3,
-   "ratio": 0.037188,
+   "pct": 69.5,
+   "ratio": 0.036718,
    "obs": 552,
    "fiable": true
   },
   "M5/M4": {
-   "pct": 76.3,
-   "ratio": 0.001335,
+   "pct": 70.6,
+   "ratio": 0.003114,
    "obs": 630,
    "fiable": true
   },
@@ -224,20 +224,20 @@
    "fiable": true
   },
   "M6/M5": {
-   "pct": 69.4,
-   "ratio": 0.003998,
+   "pct": 74.1,
+   "ratio": 0.002217,
    "obs": 618,
    "fiable": true
   },
   "M7/M5": {
-   "pct": 61.9,
-   "ratio": 0.012883,
+   "pct": 65.8,
+   "ratio": 0.011086,
    "obs": 620,
    "fiable": true
   },
   "M8/M5": {
-   "pct": 66.1,
-   "ratio": 0.015993,
+   "pct": 67.9,
+   "ratio": 0.014191,
    "obs": 552,
    "fiable": true
   },
