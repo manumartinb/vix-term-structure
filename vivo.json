@@ -1,17 +1,17 @@
 {
  "base": {
-  "spot": 17.46,
+  "spot": 17.34,
   "spot_edad_min": 15.2,
   "spot_vivo": true,
-  "valor": 0.117411,
-  "pct": 36.3,
+  "valor": 0.119377,
+  "pct": 35.5,
   "obs": 632,
   "fiable": true
  },
- "momento": "2026-12-21 19:00:08",
- "ventana_s": 3.9,
+ "momento": "2026-12-21 19:15:08",
+ "ventana_s": 2.91,
  "todas_a_la_vez": true,
- "patas_en_vivo": 7,
+ "patas_en_vivo": 8,
  "patas_total": 8,
  "historia_hasta": "2026-12-18",
  "dte_m1": 30.0,
@@ -21,46 +21,46 @@
    "hueco": "M1",
    "contrato": "VXF2027",
    "vencimiento": "2027-01-20",
-   "precio": 19.51,
+   "precio": 19.41,
    "origen": "vivo",
    "edad_min": 15.2,
-   "vela": "2026-12-21 18:45"
+   "vela": "2026-12-21 19:00"
   },
   {
    "hueco": "M2",
    "contrato": "VXG2027",
    "vencimiento": "2027-02-17",
-   "precio": 20.27,
+   "precio": 20.25,
    "origen": "vivo",
    "edad_min": 15.2,
-   "vela": "2026-12-21 18:45"
+   "vela": "2026-12-21 19:00"
   },
   {
    "hueco": "M3",
    "contrato": "VXH2027",
    "vencimiento": "2027-03-17",
-   "precio": 20.7,
+   "precio": 20.66,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-21 18:40"
+   "edad_min": 15.2,
+   "vela": "2026-12-21 19:00"
   },
   {
    "hueco": "M4",
    "contrato": "VXJ2027",
    "vencimiento": "2027-04-21",
-   "precio": 21.2,
+   "precio": 21.17,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-21 18:40"
+   "edad_min": 15.2,
+   "vela": "2026-12-21 19:00"
   },
   {
    "hueco": "M5",
    "contrato": "VXK2027",
    "vencimiento": "2027-05-18",
-   "precio": 21.4,
+   "precio": 21.35,
    "origen": "vivo",
    "edad_min": 20.2,
-   "vela": "2026-12-21 18:40"
+   "vela": "2026-12-21 18:55"
   },
   {
    "hueco": "M6",
@@ -69,202 +69,202 @@
    "precio": 21.55,
    "origen": "vivo",
    "edad_min": 20.2,
-   "vela": "2026-12-21 18:40"
+   "vela": "2026-12-21 18:55"
   },
   {
    "hueco": "M7",
    "contrato": "VXN2027",
    "vencimiento": "2027-07-21",
-   "precio": 21.95,
+   "precio": 21.9,
    "origen": "vivo",
-   "edad_min": 25.2,
-   "vela": "2026-12-21 18:35"
+   "edad_min": 20.2,
+   "vela": "2026-12-21 18:55"
   },
   {
    "hueco": "M8",
    "contrato": "VXQ2027",
    "vencimiento": "2027-08-18",
-   "precio": 22.1756,
-   "origen": "cierre_previo",
-   "edad_min": 170.2,
-   "vela": "2026-12-21 16:10"
+   "precio": 22.05,
+   "origen": "vivo",
+   "edad_min": 20.2,
+   "vela": "2026-12-21 18:55"
   }
  ],
  "pares": {
   "M2/M1": {
-   "pct": 59.0,
-   "ratio": 0.038954,
+   "pct": 54.5,
+   "ratio": 0.043277,
    "obs": 632,
    "fiable": true
   },
   "M3/M1": {
-   "pct": 60.2,
-   "ratio": 0.060994,
+   "pct": 58.3,
+   "ratio": 0.0644,
    "obs": 632,
    "fiable": true
   },
   "M4/M1": {
-   "pct": 56.6,
-   "ratio": 0.086622,
+   "pct": 55.9,
+   "ratio": 0.090675,
    "obs": 632,
    "fiable": true
   },
   "M5/M1": {
-   "pct": 58.3,
-   "ratio": 0.096873,
+   "pct": 57.2,
+   "ratio": 0.099948,
    "obs": 632,
    "fiable": true
   },
   "M6/M1": {
-   "pct": 61.2,
-   "ratio": 0.104562,
+   "pct": 59.3,
+   "ratio": 0.110252,
    "obs": 620,
    "fiable": true
   },
   "M7/M1": {
-   "pct": 58.8,
-   "ratio": 0.125064,
+   "pct": 58.1,
+   "ratio": 0.128284,
    "obs": 622,
    "fiable": true
   },
   "M8/M1": {
    "pct": 59.7,
-   "ratio": 0.136627,
+   "ratio": 0.136012,
    "obs": 554,
-   "fiable": false
+   "fiable": true
   },
   "M3/M2": {
-   "pct": 60.1,
-   "ratio": 0.021214,
+   "pct": 61.0,
+   "ratio": 0.020247,
    "obs": 632,
    "fiable": true
   },
   "M4/M2": {
-   "pct": 51.0,
-   "ratio": 0.045881,
+   "pct": 51.7,
+   "ratio": 0.045432,
    "obs": 632,
    "fiable": true
   },
   "M5/M2": {
-   "pct": 55.2,
-   "ratio": 0.055747,
+   "pct": 56.4,
+   "ratio": 0.054321,
    "obs": 632,
    "fiable": true
   },
   "M6/M2": {
-   "pct": 58.8,
-   "ratio": 0.063148,
+   "pct": 58.6,
+   "ratio": 0.064198,
    "obs": 620,
    "fiable": true
   },
   "M7/M2": {
-   "pct": 54.9,
-   "ratio": 0.082881,
+   "pct": 55.4,
+   "ratio": 0.081481,
    "obs": 622,
    "fiable": true
   },
   "M8/M2": {
-   "pct": 53.7,
-   "ratio": 0.094011,
+   "pct": 56.4,
+   "ratio": 0.088889,
    "obs": 554,
-   "fiable": false
+   "fiable": true
   },
   "M4/M3": {
-   "pct": 41.2,
-   "ratio": 0.024155,
+   "pct": 39.9,
+   "ratio": 0.024685,
    "obs": 632,
    "fiable": true
   },
   "M5/M3": {
-   "pct": 50.4,
-   "ratio": 0.033816,
+   "pct": 51.3,
+   "ratio": 0.033398,
    "obs": 632,
    "fiable": true
   },
   "M6/M3": {
-   "pct": 55.6,
-   "ratio": 0.041063,
+   "pct": 54.1,
+   "ratio": 0.043078,
    "obs": 620,
    "fiable": true
   },
   "M7/M3": {
-   "pct": 49.6,
-   "ratio": 0.060386,
+   "pct": 49.8,
+   "ratio": 0.060019,
    "obs": 622,
    "fiable": true
   },
   "M8/M3": {
-   "pct": 49.4,
-   "ratio": 0.071285,
+   "pct": 51.7,
+   "ratio": 0.06728,
    "obs": 554,
-   "fiable": false
+   "fiable": true
   },
   "M5/M4": {
-   "pct": 56.6,
-   "ratio": 0.009434,
+   "pct": 59.4,
+   "ratio": 0.008503,
    "obs": 632,
    "fiable": true
   },
   "M6/M4": {
-   "pct": 63.3,
-   "ratio": 0.016509,
+   "pct": 61.7,
+   "ratio": 0.01795,
    "obs": 620,
    "fiable": true
   },
   "M7/M4": {
-   "pct": 53.6,
-   "ratio": 0.035377,
+   "pct": 54.8,
+   "ratio": 0.034483,
    "obs": 622,
    "fiable": true
   },
   "M8/M4": {
-   "pct": 51.7,
-   "ratio": 0.046019,
+   "pct": 55.2,
+   "ratio": 0.041568,
    "obs": 554,
-   "fiable": false
+   "fiable": true
   },
   "M6/M5": {
-   "pct": 63.0,
-   "ratio": 0.007009,
+   "pct": 54.3,
+   "ratio": 0.009368,
    "obs": 620,
    "fiable": true
   },
   "M7/M5": {
-   "pct": 46.4,
-   "ratio": 0.025701,
+   "pct": 46.2,
+   "ratio": 0.025761,
    "obs": 622,
    "fiable": true
   },
   "M8/M5": {
-   "pct": 46.7,
-   "ratio": 0.036243,
+   "pct": 50.8,
+   "ratio": 0.032787,
    "obs": 554,
-   "fiable": false
+   "fiable": true
   },
   "M7/M6": {
-   "pct": 26.2,
-   "ratio": 0.018561,
+   "pct": 30.9,
+   "ratio": 0.016241,
    "obs": 612,
    "fiable": true
   },
   "M8/M6": {
-   "pct": 34.7,
-   "ratio": 0.02903,
+   "pct": 41.5,
+   "ratio": 0.023202,
    "obs": 546,
-   "fiable": false
+   "fiable": true
   },
   "M8/M7": {
-   "pct": 37.2,
-   "ratio": 0.010278,
+   "pct": 46.1,
+   "ratio": 0.006849,
    "obs": 550,
-   "fiable": false
+   "fiable": true
   }
  },
  "semaforos": [
   {
    "id": "long_put_uvxy",
    "estado": "NO",
-   "valor": 0.038954,
+   "valor": 0.043277,
    "fiable": true,
    "nombre": "LONG PUT UVXY",
    "variable": "M2/M1 - 1",
@@ -288,7 +288,7 @@
   {
    "id": "short_call_uvxy",
    "estado": "NO",
-   "valor": 0.038954,
+   "valor": 0.043277,
    "fiable": true,
    "nombre": "SHORT CALL UVXY",
    "variable": "M2/M1 - 1",
@@ -312,7 +312,7 @@
   {
    "id": "short_put_uvxy",
    "estado": "NO",
-   "valor": 0.038954,
+   "valor": 0.043277,
    "fiable": true,
    "nombre": "SHORT PUT UVXY",
    "variable": "M2/M1 - 1",
