@@ -1,262 +1,262 @@
 {
  "base": {
-  "spot": 15.8,
-  "spot_edad_min": 15.2,
+  "spot": 15.43,
+  "spot_edad_min": 20.1,
   "spot_vivo": true,
-  "valor": 0.209991,
-  "pct": 5.7,
-  "obs": 1084,
+  "valor": 0.218082,
+  "pct": 4.9,
+  "obs": 773,
   "fiable": true
  },
- "momento": "2026-12-23 22:15:07",
- "ventana_s": 3.77,
+ "momento": "2026-12-24 15:30:06",
+ "ventana_s": 4.18,
  "todas_a_la_vez": true,
  "patas_en_vivo": 8,
  "patas_total": 8,
- "historia_hasta": "2026-12-22",
- "dte_m1": 28.0,
+ "historia_hasta": "2026-12-23",
+ "dte_m1": 27.0,
  "max_edad_min": 120,
  "patas": [
   {
    "hueco": "M1",
    "contrato": "VXF2027",
    "vencimiento": "2027-01-20",
-   "precio": 19.05,
+   "precio": 18.69,
    "origen": "vivo",
-   "edad_min": 15.2,
-   "vela": "2026-12-23 22:00"
+   "edad_min": 15.1,
+   "vela": "2026-12-24 15:15"
   },
   {
    "hueco": "M2",
    "contrato": "VXG2027",
    "vencimiento": "2027-02-17",
-   "precio": 20.0,
+   "precio": 19.67,
    "origen": "vivo",
-   "edad_min": 15.2,
-   "vela": "2026-12-23 22:00"
+   "edad_min": 20.1,
+   "vela": "2026-12-24 15:10"
   },
   {
    "hueco": "M3",
    "contrato": "VXH2027",
    "vencimiento": "2027-03-17",
-   "precio": 20.46,
+   "precio": 20.2,
    "origen": "vivo",
-   "edad_min": 15.2,
-   "vela": "2026-12-23 22:00"
+   "edad_min": 15.1,
+   "vela": "2026-12-24 15:15"
   },
   {
    "hueco": "M4",
    "contrato": "VXJ2027",
    "vencimiento": "2027-04-21",
-   "precio": 21.07,
+   "precio": 20.81,
    "origen": "vivo",
-   "edad_min": 15.2,
-   "vela": "2026-12-23 22:00"
+   "edad_min": 20.1,
+   "vela": "2026-12-24 15:10"
   },
   {
    "hueco": "M5",
    "contrato": "VXK2027",
    "vencimiento": "2027-05-18",
-   "precio": 21.35,
+   "precio": 21.1,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-23 21:55"
+   "edad_min": 20.1,
+   "vela": "2026-12-24 15:10"
   },
   {
    "hueco": "M6",
    "contrato": "VXM2027",
    "vencimiento": "2027-06-16",
-   "precio": 21.56,
+   "precio": 21.37,
    "origen": "vivo",
-   "edad_min": 15.2,
-   "vela": "2026-12-23 22:00"
+   "edad_min": 45.1,
+   "vela": "2026-12-24 14:45"
   },
   {
    "hueco": "M7",
    "contrato": "VXN2027",
    "vencimiento": "2027-07-21",
-   "precio": 21.98,
+   "precio": 21.8,
    "origen": "vivo",
-   "edad_min": 20.2,
-   "vela": "2026-12-23 21:55"
+   "edad_min": 25.1,
+   "vela": "2026-12-24 15:05"
   },
   {
    "hueco": "M8",
    "contrato": "VXQ2027",
    "vencimiento": "2027-08-18",
-   "precio": 22.0,
+   "precio": 21.95,
    "origen": "vivo",
-   "edad_min": 60.2,
-   "vela": "2026-12-23 21:15"
+   "edad_min": 55.1,
+   "vela": "2026-12-24 14:35"
   }
  ],
  "pares": {
   "M2/M1": {
-   "pct": 50.8,
-   "ratio": 0.049869,
-   "obs": 1084,
+   "pct": 49.9,
+   "ratio": 0.052434,
+   "obs": 773,
    "fiable": true
   },
   "M3/M1": {
-   "pct": 54.7,
-   "ratio": 0.074016,
-   "obs": 1084,
+   "pct": 52.1,
+   "ratio": 0.080792,
+   "obs": 773,
    "fiable": true
   },
   "M4/M1": {
-   "pct": 49.0,
-   "ratio": 0.106037,
-   "obs": 1084,
+   "pct": 46.1,
+   "ratio": 0.11343,
+   "obs": 773,
    "fiable": true
   },
   "M5/M1": {
-   "pct": 51.3,
-   "ratio": 0.120735,
-   "obs": 1084,
+   "pct": 47.2,
+   "ratio": 0.128946,
+   "obs": 773,
    "fiable": true
   },
   "M6/M1": {
-   "pct": 54.1,
-   "ratio": 0.131759,
-   "obs": 1067,
+   "pct": 49.9,
+   "ratio": 0.143392,
+   "obs": 765,
    "fiable": true
   },
   "M7/M1": {
-   "pct": 50.4,
-   "ratio": 0.153806,
-   "obs": 1063,
+   "pct": 46.7,
+   "ratio": 0.166399,
+   "obs": 755,
    "fiable": true
   },
   "M8/M1": {
-   "pct": 54.2,
-   "ratio": 0.154856,
-   "obs": 957,
+   "pct": 48.6,
+   "ratio": 0.174425,
+   "obs": 691,
    "fiable": true
   },
   "M3/M2": {
-   "pct": 57.3,
-   "ratio": 0.023,
-   "obs": 1084,
+   "pct": 53.8,
+   "ratio": 0.026945,
+   "obs": 773,
    "fiable": true
   },
   "M4/M2": {
-   "pct": 45.6,
-   "ratio": 0.0535,
-   "obs": 1084,
+   "pct": 42.4,
+   "ratio": 0.057956,
+   "obs": 773,
    "fiable": true
   },
   "M5/M2": {
-   "pct": 47.6,
-   "ratio": 0.0675,
-   "obs": 1084,
+   "pct": 44.3,
+   "ratio": 0.0727,
+   "obs": 773,
    "fiable": true
   },
   "M6/M2": {
-   "pct": 51.0,
-   "ratio": 0.078,
-   "obs": 1067,
+   "pct": 48.0,
+   "ratio": 0.086426,
+   "obs": 765,
    "fiable": true
   },
   "M7/M2": {
-   "pct": 47.1,
-   "ratio": 0.099,
-   "obs": 1063,
+   "pct": 43.0,
+   "ratio": 0.108287,
+   "obs": 755,
    "fiable": true
   },
   "M8/M2": {
-   "pct": 51.8,
-   "ratio": 0.1,
-   "obs": 957,
+   "pct": 45.7,
+   "ratio": 0.115913,
+   "obs": 691,
    "fiable": true
   },
   "M4/M3": {
-   "pct": 31.3,
-   "ratio": 0.029814,
-   "obs": 1084,
+   "pct": 30.4,
+   "ratio": 0.030198,
+   "obs": 773,
    "fiable": true
   },
   "M5/M3": {
-   "pct": 40.1,
-   "ratio": 0.0435,
-   "obs": 1084,
+   "pct": 39.4,
+   "ratio": 0.044554,
+   "obs": 773,
    "fiable": true
   },
   "M6/M3": {
-   "pct": 44.9,
-   "ratio": 0.053763,
-   "obs": 1067,
+   "pct": 42.1,
+   "ratio": 0.057921,
+   "obs": 765,
    "fiable": true
   },
   "M7/M3": {
-   "pct": 41.4,
-   "ratio": 0.074291,
-   "obs": 1063,
+   "pct": 38.7,
+   "ratio": 0.079208,
+   "obs": 755,
    "fiable": true
   },
   "M8/M3": {
-   "pct": 47.4,
-   "ratio": 0.075269,
-   "obs": 957,
+   "pct": 41.3,
+   "ratio": 0.086634,
+   "obs": 691,
    "fiable": true
   },
   "M5/M4": {
-   "pct": 49.7,
-   "ratio": 0.013289,
-   "obs": 1084,
+   "pct": 49.2,
+   "ratio": 0.013936,
+   "obs": 773,
    "fiable": true
   },
   "M6/M4": {
-   "pct": 56.8,
-   "ratio": 0.023256,
-   "obs": 1067,
+   "pct": 51.0,
+   "ratio": 0.02691,
+   "obs": 765,
    "fiable": true
   },
   "M7/M4": {
-   "pct": 45.1,
-   "ratio": 0.043189,
-   "obs": 1063,
+   "pct": 41.9,
+   "ratio": 0.047573,
+   "obs": 755,
    "fiable": true
   },
   "M8/M4": {
-   "pct": 53.0,
-   "ratio": 0.044139,
-   "obs": 957,
+   "pct": 46.1,
+   "ratio": 0.054781,
+   "obs": 691,
    "fiable": true
   },
   "M6/M5": {
-   "pct": 53.0,
-   "ratio": 0.009836,
-   "obs": 1067,
+   "pct": 45.3,
+   "ratio": 0.012796,
+   "obs": 765,
    "fiable": true
   },
   "M7/M5": {
-   "pct": 42.0,
-   "ratio": 0.029508,
-   "obs": 1063,
+   "pct": 36.2,
+   "ratio": 0.033175,
+   "obs": 755,
    "fiable": true
   },
   "M8/M5": {
-   "pct": 52.8,
-   "ratio": 0.030445,
-   "obs": 957,
+   "pct": 41.9,
+   "ratio": 0.040284,
+   "obs": 691,
    "fiable": true
   },
   "M7/M6": {
-   "pct": 25.4,
-   "ratio": 0.019481,
-   "obs": 1051,
+   "pct": 24.8,
+   "ratio": 0.020122,
+   "obs": 752,
    "fiable": true
   },
   "M8/M6": {
-   "pct": 47.2,
-   "ratio": 0.020408,
-   "obs": 946,
+   "pct": 35.6,
+   "ratio": 0.027141,
+   "obs": 686,
    "fiable": true
   },
   "M8/M7": {
-   "pct": 70.2,
-   "ratio": 0.00091,
-   "obs": 946,
+   "pct": 49.6,
+   "ratio": 0.006881,
+   "obs": 680,
    "fiable": true
   }
  },
@@ -264,7 +264,7 @@
   {
    "id": "long_put_uvxy",
    "estado": "NO",
-   "valor": 0.049869,
+   "valor": 0.052434,
    "fiable": true,
    "nombre": "LONG PUT UVXY",
    "variable": "M2/M1 - 1",
@@ -273,9 +273,9 @@
    "edge": "fuerte",
    "formato": "pct",
    "oficial_estado": "NO",
-   "oficial_fecha": "2026-12-22",
-   "oficial_valor": 0.041568,
-   "oficial_racha": 5,
+   "oficial_fecha": "2026-12-23",
+   "oficial_valor": 0.049855,
+   "oficial_racha": 6,
    "oficial_motivo": null,
    "accion_si": "Comprar puts de UVXY con mas de 200 dias a vencimiento, en los strikes con delta mas cercana a -0,40 y a -0,50, a precio medio, a las 10:30 de Nueva York (16:30 en Espana) de la sesion siguiente al cierre. Cada sesion en verde es una entrada. La evidencia promedia todos los vencimientos de mas de 200 dias y los dos deltas; el vencimiento mas lejano rinde unos 3 pp menos.",
    "salida": "Vender cuando pase la mitad de los dias que le quedaban a la put al comprarla (si quedaban 330, a los 165).",
@@ -288,7 +288,7 @@
   {
    "id": "short_call_uvxy",
    "estado": "NO",
-   "valor": 0.049869,
+   "valor": 0.052434,
    "fiable": true,
    "nombre": "SHORT CALL UVXY",
    "variable": "M2/M1 - 1",
@@ -297,9 +297,9 @@
    "edge": "fuerte",
    "formato": "pct",
    "oficial_estado": "NO",
-   "oficial_fecha": "2026-12-22",
-   "oficial_valor": 0.041568,
-   "oficial_racha": 5,
+   "oficial_fecha": "2026-12-23",
+   "oficial_valor": 0.049855,
+   "oficial_racha": 6,
    "oficial_motivo": null,
    "accion_si": "Vender call spread de UVXY: vender la call con mas de 220 dias a vencimiento (deltas 0,3 a 0,6: con 0,1-0,2 casi nunca existe la pata de techo) y comprar, del mismo vencimiento, la call del primer strike igual o mayor que el doble del vendido (techo). Si esa call no cotiza, esa linea no se opera. Precio medio, a las 10:30 de Nueva York (16:30 en Espana) de la sesion siguiente al cierre. NUNCA la call desnuda: en mar-2020 la cartera perdio mas del doble de su capital.",
    "salida": "Recomprar el spread cuando pase el 90 % de los dias que le quedaban al vender (si quedaban 380, a los 342). Sin stops: cerrar en el pico del miedo es lo peor que se puede hacer con esta venta.",
@@ -312,7 +312,7 @@
   {
    "id": "short_put_uvxy",
    "estado": "NO",
-   "valor": 0.049869,
+   "valor": 0.052434,
    "fiable": true,
    "nombre": "SHORT PUT UVXY",
    "variable": "M2/M1 - 1",
@@ -321,9 +321,9 @@
    "edge": "moderado",
    "formato": "pct",
    "oficial_estado": "NO",
-   "oficial_fecha": "2026-12-22",
-   "oficial_valor": 0.041568,
-   "oficial_racha": 72,
+   "oficial_fecha": "2026-12-23",
+   "oficial_valor": 0.049855,
+   "oficial_racha": 73,
    "oficial_motivo": null,
    "accion_si": "Vender put de UVXY con 15 a 29 dias a vencimiento y delta 0,1-0,2 (strike en torno al 80 % de UVXY), a pelo y con el efectivo para cubrirla (strike x 100), a precio medio, a las 10:30 de Nueva York (16:30 en Espana) de la sesion siguiente al cierre. Edge moderado: tamano pequeno. Si la put no tiene comprador (bid 0), no se vende.",
    "salida": "Recomprar la put cuando pase el 90 % de los dias que le quedaban al vender (unos 19 dias). Sin stops.",
