@@ -1,15 +1,15 @@
 {
  "base": {
   "spot": null,
-  "spot_edad_min": 1595.1,
+  "spot_edad_min": 1610.2,
   "spot_vivo": false,
   "valor": null,
   "pct": null,
   "obs": 0,
   "fiable": false
  },
- "momento": "2026-12-25 21:45:04",
- "ventana_s": 3.01,
+ "momento": "2026-12-25 22:00:07",
+ "ventana_s": 3.19,
  "todas_a_la_vez": true,
  "patas_en_vivo": 0,
  "patas_total": 8,
@@ -23,7 +23,7 @@
    "vencimiento": "2027-01-20",
    "precio": 18.5566,
    "origen": "cierre_previo",
-   "edad_min": 1595.1,
+   "edad_min": 1610.2,
    "vela": "2026-12-24 19:10"
   },
   {
@@ -32,7 +32,7 @@
    "vencimiento": "2027-02-17",
    "precio": 19.5977,
    "origen": "cierre_previo",
-   "edad_min": 1595.1,
+   "edad_min": 1610.2,
    "vela": "2026-12-24 19:10"
   },
   {
@@ -41,7 +41,7 @@
    "vencimiento": "2027-03-17",
    "precio": 20.1106,
    "origen": "cierre_previo",
-   "edad_min": 1595.1,
+   "edad_min": 1610.2,
    "vela": "2026-12-24 19:10"
   },
   {
@@ -50,7 +50,7 @@
    "vencimiento": "2027-04-21",
    "precio": 20.7382,
    "origen": "cierre_previo",
-   "edad_min": 1595.1,
+   "edad_min": 1610.2,
    "vela": "2026-12-24 19:10"
   },
   {
@@ -59,7 +59,7 @@
    "vencimiento": "2027-05-18",
    "precio": 21.05,
    "origen": "cierre_previo",
-   "edad_min": 1595.1,
+   "edad_min": 1610.2,
    "vela": "2026-12-24 19:10"
   },
   {
@@ -68,7 +68,7 @@
    "vencimiento": "2027-06-16",
    "precio": 21.309,
    "origen": "cierre_previo",
-   "edad_min": 1595.1,
+   "edad_min": 1610.2,
    "vela": "2026-12-24 19:10"
   },
   {
@@ -77,7 +77,7 @@
    "vencimiento": "2027-07-21",
    "precio": 21.709,
    "origen": "cierre_previo",
-   "edad_min": 1600.1,
+   "edad_min": 1615.2,
    "vela": "2026-12-24 19:05"
   },
   {
@@ -86,7 +86,7 @@
    "vencimiento": "2027-08-18",
    "precio": 21.8,
    "origen": "cierre_previo",
-   "edad_min": 1605.1,
+   "edad_min": 1620.2,
    "vela": "2026-12-24 19:00"
   }
  ],
